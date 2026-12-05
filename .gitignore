@@ -1,0 +1,29 @@
+# Keil uVision build artifacts
+*.o
+*.d
+*.axf
+*.bin
+*.hex
+*.map
+*.htm
+*.lnp
+*.sct
+*.dep
+*.lst
+*.crf
+*.iex
+*.tra
+*.plg
+*.uvguix.*
+*.uvoptx
+Objects/
+Listings/
+DebugConfig/
+RTE/_Target_1/
+
+# Python / local tooling
+__pycache__/
+*.pyc
+.superpowers/
+docs/
+scripts/
